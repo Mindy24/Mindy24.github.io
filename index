@@ -1,47 +1,76 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="th">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio | Student Edition</title>
-    <link rel="stylesheet" href="style.css">
+    <title>Portfolio ของฉัน (ฉบับศึกษา HTML)</title>
 </head>
 <body>
 
-    <nav>
-        <div class="logo">DevStudent</div>
-        <ul>
-            <li><a href="#about">About</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-    </nav>
-
-    <header id="about">
-        <h1>Hi, I'm <span class="highlight">Alex</span></h1>
-        <p>A passionate learner exploring the world of Web Development.</p>
+    <header>
+        <h1>ยินดีต้อนรับสู่ Portfolio ของฉัน</h1>
+        <nav>
+            <ul>
+                <li><a href="#about">เกี่ยวกับฉัน</a></li>
+                <li><a href="#skills">ทักษะ</a></li>
+                <li><a href="#projects">ผลงาน</a></li>
+                <li><a href="#contact">ติดต่อ</a></li>
+            </ul>
+        </nav>
     </header>
 
-    <section id="projects">
-        <h2>My Learning Journey</h2>
-        <div class="project-container">
-            <div class="card">
-                <h3>Project One</h3>
-                <p>A simple calculator built with HTML and CSS.</p>
-                <a href="#" class="btn">View Project</a>
-            </div>
-            <div class="card">
-                <h3>Project Two</h3>
-                <p>A responsive landing page for a fictional brand.</p>
-                <a href="#" class="btn">View Project</a>
-            </div>
-        </div>
+    <hr> <section id="about">
+        <h2>เกี่ยวกับฉัน</h2>
+        <p>สวัสดีครับ! ผมชื่อ <strong>[ชื่อของคุณ]</strong> กำลังศึกษาเรื่องการเขียนเว็บด้วย HTML</p>
+        <p>เป้าหมายของผมคือการเป็นนักพัฒนาเว็บไซต์มืออาชีพในอนาคต</p>
     </section>
 
-    <footer id="contact">
-        <p>Interested in collaborating? Reach out!</p>
-        <p>Email: hello@example.com</p>
-        <p>&copy; 2026 My Study Portfolio</p>
+    <section id="skills">
+        <h2>ทักษะของฉัน</h2>
+        <ul>
+            <li>พื้นฐาน HTML5</li>
+            <li>การวางโครงสร้างเว็บไซต์</li>
+            <li>การใช้งาน Hyperlinks</li>
+            <li>การจัดการรูปภาพและตาราง</li>
+        </ul>
+    </section>
+
+    <section id="projects">
+        <h2>ผลงานที่ผ่านมา</h2>
+        <ol>
+            <li>
+                <h3>โปรเจกต์ที่ 1: หน้า Resume ของฉัน</h3>
+                <p>รายละเอียด: เป็นการฝึกใช้ Tag พื้นฐานทั้งหมดในหน้าเดียว</p>
+                <p><a href="https://google.com" target="_blank">ดูตัวอย่างผลงาน</a></p>
+            </li>
+            <li>
+                <h3>โปรเจกต์ที่ 2: แบบฟอร์มรับข้อมูล</h3>
+                <p>รายละเอียด: ฝึกการสร้าง Input และ Button</p>
+            </li>
+        </ol>
+    </section>
+
+    <hr>
+
+    <section id="contact">
+        <h2>ช่องทางการติดต่อ</h2>
+        <table border="1">
+            <tr>
+                <th>ช่องทาง</th>
+                <th>รายละเอียด</th>
+            </tr>
+            <tr>
+                <td>อีเมล</td>
+                <td>example@email.com</td>
+            </tr>
+            <tr>
+                <td>Line ID</td>
+                <td>my_id_123</td>
+            </tr>
+        </table>
+    </section>
+
+    <footer>
+        <p>Copyright &copy; 2026 จัดทำโดย [ชื่อของคุณ]</p>
     </footer>
 
 </body>
